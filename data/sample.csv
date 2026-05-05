@@ -1,0 +1,6 @@
+order_id,customer_id,amount,city,date
+1,101,500,Hyderabad,2024-01-01
+2,102,300,Bangalore,2024-01-02
+3,101,700,Hyderabad,2024-01-03
+4,103,200,Chennai,2024-01-04
+5,104,900,Bangalore,2024-01-05
